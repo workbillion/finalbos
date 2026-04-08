@@ -1,0 +1,4 @@
+
+websockets
+python-binance
+google-generativeai
